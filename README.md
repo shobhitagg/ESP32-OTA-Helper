@@ -15,7 +15,7 @@ The image below illustrates the concept:
 3. Call the `setupOTA` function with your WiFi credentials in the `setup` function.
 4. Call the `handleOTA` function in the `loop` function.
 
-<!-- > [!Note] -->
+> [!Note]
 > Above steps are implemented in the provided `OTAHelperSketch` example sketch.
 > You can make a copy of the `OTAHelperSketch` folder and modify the sketch as per your requirements.
 
@@ -33,10 +33,10 @@ The image below illustrates the concept:
 2. In the Arduino IDE, go to `Tools` > `Port` and select the network port corresponding to your ESP32 device.
 3. Upload the sketch again, this time it will be uploaded over-the-air (OTA).
 
-    > [!Note]
-    > It might take a few seconds for the network port to appear after the ESP32 connects to WiFi.
+> [!Note]
+> It might take a few seconds for the network port to appear after the ESP32 connects to WiFi.
 
-    ![Upload via OTA](doc_files/ota-upload.png)
+![Upload via OTA](doc_files/ota-upload.png)
 
 4. When prompted, enter the OTA password. Default is `admin`.
 
